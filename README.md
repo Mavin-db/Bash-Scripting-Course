@@ -16,6 +16,13 @@ This project demonstrates:
 
 It is suitable as part of a professional portfolio for cybersecurity, IT, software engineering, or digital technologies education.
 
+## Classroom Use
+
+This course was successfully delivered to Upper Primary students at Brisbane Montessori School in Term 4 (2025),
+with learners progressing from basic input and conditionals to building and running
+a complete text-based adventure game. The structure and pacing have been classroom-tested
+and refined for student engagement and comprehension.
+
 ## Repository Structure
 
 ```
