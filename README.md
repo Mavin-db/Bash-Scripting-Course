@@ -4,6 +4,10 @@ This repository contains a structured, beginner-friendly Bash scripting course t
 to building a complete text-based adventure game. The course is designed to be accessible for new programmers while
 demonstrating clean software-development practices such as modularisation, documentation, and incremental learning design.
 
+## License
+This project is licensed under the Creative Commons Attribution-NonCommercial 4.0
+International (CC BY-NC 4.0).
+
 ## Purpose
 
 This project demonstrates:
