@@ -79,14 +79,46 @@ The final script, `combine.sh`, includes:
 - Modular functions for item handling
 - A main `while` loop acting as the game engine
 
-## Curriculum Alignment (ACARA v9)
+## ACARA Digital Technologies Curriculum Alignment (Version 9)
+These lessons align with the Years 7–8 Australian Curriculum: Digital Technologies achievement
+standard and address the following content descriptions through the design, development and
+refinement of a Bash scripting adventure game.
 
-This course aligns with the Years 7–8 Digital Technologies content:
+- AC9TDI8P04 - Define and decompose real-world problems, considering design criteria and user stories.
+Students interpret a game brief and break the problem into manageable parts (commands,
+rooms, rules, win conditions, inventory, and feedback messages). They develop design criteria
+(e.g., clear prompts, consistent commands, meaningful error messages) and user stories (e.g.,
+“As a player, I want a help command so I can recover when I’m stuck.”).
 
-- AC9TDI8P09 — implement, modify and debug programs involving control structures
-and functions in a general-purpose programming language
-- AC9TDI8P10 — evaluate existing and student solutions against the design criteria,
-user stories and possible future impact
+- AC9TDI8P07 -Design the user experience of a digital system.
+Students design and refine a text-based user interface, making deliberate choices about prompt
+style, command structure, feedback clarity, hinting, and error handling so the game is usable and
+consistent.
+
+- AC9TDI8P08 - Generate, modify, communicate and evaluate alternative designs.
+Students explore and compare different ways to design and implement features of the adventure
+game. They modify and refine their solutions through testing and iteration, and communicate
+their design decisions through code structure, comments, and supporting documentation.
+
+- AC9TDI8P09 - Implement, modify and debug programs involving control structures and functions in a
+general-purpose programming language.
+Students implement and refine the adventure game using variables, functions, and control
+structures including sequence, selection (if, case) and iteration (while, for). They test and
+debug their programs to identify and correct logic errors, improve reliability, and ensure the
+game behaves as intended.
+- AC9TDI8P10 - evaluate existing and student solutions against the design criteria, user stories and
+possible future impact.
+Students implement a complete text-based adventure game using Bash scripting. The program
+includes a command-line user interface that accepts user input and provides feedback using
+branching and iteration to control game flow. Students modify and refine the interface and
+program logic to improve functionality and usability.
+
+- AC9TDI8P11 - Select and use a range of digital tools efficiently, including unfamiliar features, to create,
+locate and communicate content, consistently applying common conventions.
+Students apply tool-based workflows to develop and manage the project (editing scripts,
+organising files, setting permissions, running and testing from the terminal, and documenting
+usage). They apply consistent conventions such as readable naming, structured folders,
+comments, and clear in-program help text.
 
 ## How to Run
 
